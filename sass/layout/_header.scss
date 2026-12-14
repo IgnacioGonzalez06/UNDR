@@ -1,4 +1,5 @@
 @use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
 
 .header {
     display: flex;
@@ -11,18 +12,18 @@
         flex-direction: column;
         align-items: center;
         margin: 0px 0px 10px 20px;
-        
+
     }
 
     .logo {
-        a{
-        font-family: v.$font-ppal;
-        font-size: 5.3rem;
-        color: v.$logo;
-        font-weight: 700;
-        text-decoration: none;
+        a {
+            font-family: v.$font-ppal;
+            font-size: 5.3rem;
+            color: v.$logo;
+            font-weight: 700;
+            text-decoration: none;
         }
-        
+
     }
 
     .slogan {
@@ -32,11 +33,12 @@
     }
 
     .navbar {
-        .container-fluid{
+        .container-fluid {
             justify-content: end;
             text-align: end;
             padding: 20px;
         }
+
         .navbar-toggler {
             background-color: v.$text;
         }
@@ -48,6 +50,15 @@
 
             &:hover {
                 text-decoration: underline;
+            }
+        }
+    }
+
+    @include m.responsive(768px) {
+        .principal {
+            margin: 20px;
+            h2 {
+                display: none;
             }
         }
     }

@@ -1,4 +1,5 @@
 @use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
 
 .proyects {
     display: flex;
@@ -27,6 +28,39 @@
                 align-self: center;
                 margin: 30px;
                 border-radius: 20px;
+            }
+        }
+    }
+}
+
+@include m.responsive(768px){
+    .proyects{
+        .sub-title{
+            font-size: 1.9rem;
+            margin-bottom: 0;
+        }
+        .img-container{
+            grid-template-columns: repeat(2, 1fr);
+            .grid-img{
+                img{
+                    width: 35vw;
+                }
+            }
+        }
+    }
+}
+
+@include m.responsive(){
+    .proyects{
+        .sub-title{
+            font-size: 1.6rem;
+        }
+        .img-container{
+            grid-template-columns: repeat(1, 1fr);
+            .grid-img{
+                img{
+                    width: 50vw;
+                }
             }
         }
     }

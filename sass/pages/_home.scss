@@ -1,63 +1,95 @@
 @use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
 
 
-
-.description{
+.description {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    .cont-1{
+    .cont-1 {
         margin-top: 30px;
-        p{
+        p {
             text-align: center;
         }
-        h3{
+        h3 {
             color: v.$accent;
             font-family: v.$font-ppal;
             font-size: 2.6rem;
             text-align: center;
         }
     }
-    .carousel{
+    .carousel {
         width: 50vw;
         height: auto;
-        .carousel-inner{
-            border-radius:20px;
+        .carousel-inner {
+            border-radius: 20px;
         }
-        .carousel-item{
+        .carousel-item {
             img {
-                border-radius:20px;
+                border-radius: 20px;
             }
         }
     }
 }
 
-.card-article{
+.card-article {
     display: flex;
     flex-direction: column;
     text-align: center;
     margin-top: 50px;
-    .cards{
+    h2 {
+        color: v.$accent;
+        font-family: v.$font-ppal;
+        font-size: 2.6rem;
+        text-align: center;
+    }
+    .cards {
         display: flex;
         justify-content: center;
         gap: 25px;
         margin: 50px 0px 50px 0px;
-        .card{
+        .card {
             background-color: v.$background-sec;
             color: v.$text;
             font-size: 1.3rem;
-            .card-body{
-                .btn-outline-info{
+            .card-body {
+                .btn-outline-info {
                     border: solid 2px v.$logo;
                     border-radius: 12px;
                     color: v.$logo;
-                    &:hover{
+                    &:hover {
                         background-color: v.$logo;
                         color: #000;
                     }
                 }
             }
+        }
+    }
+}
+
+@include m.responsive(768px) {
+    .description {
+        .cont-1 {
+            h3 {
+                font-size: 1.7rem;
+            }
+            p {
+                font-size: 1.3rem;
+                padding: 0px 20px;
+            }
+        }
+        .carousel {
+            width: 75vw;
+        }
+    }
+    .card-article {
+        h2{
+            font-size: 1.7rem;
+        }
+        .cards {
+            flex-direction: column;
+            align-items: center;
         }
     }
 }

@@ -57,6 +57,14 @@ body .info {
 .header .navbar .nav-link:hover {
   text-decoration: underline;
 }
+@media (max-width: 768px) {
+  .header .principal {
+    margin: 20px;
+  }
+  .header .principal h2 {
+    display: none;
+  }
+}
 
 .footer {
   display: flex;
@@ -122,6 +130,12 @@ body .info {
   text-align: center;
   margin-top: 50px;
 }
+.card-article h2 {
+  color: #D97736;
+  font-family: Tektur, Sans-serif;
+  font-size: 2.6rem;
+  text-align: center;
+}
 .card-article .cards {
   display: flex;
   justify-content: center;
@@ -143,6 +157,25 @@ body .info {
   color: #000;
 }
 
+@media (max-width: 768px) {
+  .description .cont-1 h3 {
+    font-size: 1.7rem;
+  }
+  .description .cont-1 p {
+    font-size: 1.3rem;
+    padding: 0px 20px;
+  }
+  .description .carousel {
+    width: 75vw;
+  }
+  .card-article h2 {
+    font-size: 1.7rem;
+  }
+  .card-article .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
 main .sub-title {
   font-family: Tektur, Sans-serif;
   font-size: 2.2rem;
@@ -246,6 +279,29 @@ main .rrss li .logo-rrss {
   border-radius: 20px;
 }
 
+@media (max-width: 768px) {
+  .proyects .sub-title {
+    font-size: 1.9rem;
+    margin-bottom: 0;
+  }
+  .proyects .img-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .proyects .img-container .grid-img img {
+    width: 35vw;
+  }
+}
+@media (max-width: 480px) {
+  .proyects .sub-title {
+    font-size: 1.6rem;
+  }
+  .proyects .img-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .proyects .img-container .grid-img img {
+    width: 50vw;
+  }
+}
 .description-2 {
   display: flex;
   flex-direction: row;
@@ -271,6 +327,27 @@ main .rrss li .logo-rrss {
   font-family: Josefin Sans, Sans-serif;
   font-size: 1.3rem;
   text-align: center;
+}
+
+@media (max-width: 768px) {
+  .description-2 {
+    flex-direction: column;
+  }
+  .description-2 figure {
+    margin: 0;
+  }
+  .description-2 figure .img-2 {
+    padding: 0;
+    width: 70vw;
+    border-radius: 25px;
+  }
+  .description-2 .cont-2 .sub-title {
+    font-size: 1.7rem;
+  }
+  .description-2 .cont-2 p {
+    font-size: 1.3rem;
+    padding: 0px 20px;
+  }
 }
 
 /*# sourceMappingURL=styles.css.map */
