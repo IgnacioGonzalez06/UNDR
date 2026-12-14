@@ -1,4 +1,5 @@
 @use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
 
 main {
     .sub-title {
@@ -9,7 +10,6 @@ main {
         align-self: center;
         margin-top: 20px;
     }
-
     .grid-container {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
@@ -19,27 +19,22 @@ main {
             "envio envio"
         ;
         gap: 40px;
-
         .payment {
             grid-area: payment;
         }
-
         .ubi {
             grid-area: ubi;
         }
-
         .envio {
             grid-area: envio;
-            img{
+            img {
                 margin-bottom: 50px;
             }
         }
-
         .ubi,
         .payment {
             margin: 30px 20px 0px 20px;
         }
-
         div {
             font-family: v.$font-sec;
             font-size: 1.5rem;
@@ -48,18 +43,35 @@ main {
             text-align: center;
             align-items: center;
             justify-content: center;
-
             .quest {
                 color: var(--logo);
                 font-size: 2.3rem;
             }
-
             .grid-imagen {
                 width: 30vw;
                 height: auto;
                 margin-top: 25px;
                 background-color: #47474757;
                 border-radius: 20px;
+            }
+        }
+    }
+}
+
+@include m.responsive(768px) {
+    main {
+        .grid-container {
+            grid-template-columns: repeat(1, 1fr);
+            grid-template-rows: repeat(1, 1fr);
+            grid-template-areas:
+                "ubi"
+                "payment "
+                "envio"
+            ;
+            div {
+                .grid-imagen {
+                    width: 80vw;
+                }
             }
         }
     }

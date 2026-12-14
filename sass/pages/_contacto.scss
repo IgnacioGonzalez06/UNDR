@@ -1,9 +1,40 @@
 @use "../utilities/variables" as v;
 
 main {
+    .form-container{
+        display: flex;
+        justify-content: center;
+        
+        .form{
+            display: flex;
+            flex-direction: column;
+            width: 50vw;
+            height: auto;
+            background-color: v.$background-sec;
+            border-radius: 20px;
+            padding-top: 10px;
+            margin-top: 40px;
+            align-items: center;
+            p{
+            font-family: v.$font-sec;
+            font-size: 1.5rem;
+            text-align: center;  
+            margin: 0;
+            }
+            .form-input{
+                width: 30vw;
+                height: 5vh;
+                margin: 10px;
+            }
+            .bttn{
+                margin-bottom: 10px;
+                width: 25vw;
+            }
+        }
+    }
     .sub-title {
         font-family: v.$font-ppal;
-        font-size: 2.2rem;
+        font-size: 1.8rem;
         color: v.$accent;
         text-align: center;
         align-self: center;
